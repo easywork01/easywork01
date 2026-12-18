@@ -1,29 +1,33 @@
-<h1 align="center">Hi 👋, I'm Pranjal</h1>
-<h3 align="center">HBTI '23 grad, Full Stack Dev. Worked on diverse projects. MERN expert, skilled in C++, Data Structures, and OOPs. Passionate about coding and problem-solving.</h3>
+<h1 align="center">Hi, I’m Pranjal Raj Gupta 👋</h1>
+<p align="center"><strong>Software Engineer · Backend & Full-Stack Development</strong></p>
+<p align="center">
+  <a href="mailto:pranjalrajg@gmail.com">pranjalrajg@gmail.com</a> ·
+  <a href="https://leetcode.com/pranjal4554/">LeetCode</a> ·
+  <a href="https://github.com/easywork01?tab=repositories">Repositories</a>
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=easywork01&label=Profile%20views&color=0e75b6&style=flat" alt="easywork01" /> </p>
+I’m a software engineer at **Tata Consultancy Services** in Pune with 3+ years of experience building APIs and web applications. I work mostly with TypeScript, Node.js, and React. I especially enjoy tracking down slow queries and making large datasets easier to search.
 
-- Nowadays, I’m exploring Web Development. I regularly practice DSA questions on [Leetcode.](https://leetcode.com/pranjal4554/)
+## Selected work
 
-- 📫 How to reach me **pranjalrajg@gmail.com**
+- **Vulnerability analytics** — Built NestJS APIs and React dashboards for exploring millions of vulnerability records. Reduced backend latency by **40%** by optimizing Azure Cosmos DB queries.
+- **Location-based restaurant search** — Used MongoDB geospatial indexes and `$geoNear` to find nearby restaurants, cutting search latency by **60%**.
+- **AI-assisted vulnerability analysis** — Built a LangGraph workflow that classifies questions, generates SQL, and retries failed queries. A validation step restricts execution to `SELECT` statements.
 
+## Tools I work with
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-plain.svg" height="40" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
-</div>
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, C++ |
+| Backend | Node.js, NestJS, Express, FastAPI, REST, GraphQL |
+| Frontend | React, Next.js, Redux, Storybook |
+| Data | MongoDB, Azure Cosmos DB, SQL Server, Redis |
+| Delivery & testing | Azure App Service, Azure DevOps, Git, Jest |
 
-###
+## Currently learning
+
+I’m exploring distributed systems with Java, Spring Boot, and Kafka, and practising data structures and algorithms on [LeetCode](https://leetcode.com/pranjal4554/).
+
+B.Tech · HBTI Kanpur · Class of 2023
+
+<img src="https://komarev.com/ghpvc/?username=easywork01&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views" />
